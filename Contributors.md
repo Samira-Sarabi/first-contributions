@@ -9,6 +9,7 @@
 - _Frontend Developer & Enthusiast 🚀_
 - [Stella](https://github.com/KyelSin) **First Contribution(♡˙︶˙♡)**	
 - [cyberph3onix]https://github.com/cyberph3onix
+- [Samira Sarab](https://github.com/Samira-Sarabi/)
 - [Talha Bin Rafique] (https://github.com/cykillon3)
 - [mohit5723] (https://github.com/mohit5723)
 - [GokulnathUW] (https://github.com/GokulnathUW)
